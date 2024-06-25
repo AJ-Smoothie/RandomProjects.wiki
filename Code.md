@@ -21,7 +21,7 @@ The first thing you need to understand is variable types. Each platform has diff
 
 In programming, we like creating human readable words to represent numbers or expressions. These are called variables. We must create variables before we can use them. Variables also have to be of some type, so we when we create a variable, we tell the computer what type they are. They follow this simple format:
 
-`(Type) (variableName) = (someValue);` i.e. `int flowers = 5;` & `bool happyBartender = false;`
+`(Type) (variableName) = (someValue);` i.e. `int a = 5;` & `bool happyBartender = false;`
 
 Notice how after each statement we end with a semicolon? We always terminate statements with semicolons. After the variables have been created, we can use them as we wish, we don't have to re-make them. 
 ```
@@ -33,3 +33,31 @@ result = flowers / 2;
 We can easily change the value of a variable. In the code above, `result` was equal to 0, then we quickly set it to equal whatever `(flowers / 2)` is.
 
 This may seem strange, but we can absolutely use the following code: `flowers = flowers / 2;`. `flowers` starts off by equaling 10. This statement says, "`flowers` new value is going to equal `flowers` (aka 10) / 2." `flowers` will equal 5 after this.
+
+In C++, anywhere you see a number value, you can replace it with an expression. For instance with `int b = 11;`, the 11 can be replaced with the expression, `(6+5)`. In further detail:
+```
+int a = 5;
+int b = 15;
+int c = a + b;     // c = 20
+int d = (a + b) / 2;     // d = 10
+// don't confuse comments // with division /.
+```
+
+***
+**Homework:**
+
+Create 2 variables, giving them values of 20 and 10. Create a 3rd variable that equals the multiplication of the first 2 variables.
+
+<details>
+<summary><b>Show Answer</b></summary>
+
+```
+int a = 20;
+int b = 10;
+int c = 20 * 10;
+```
+</details>
+
+***
+
+Hello!
